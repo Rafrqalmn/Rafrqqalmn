@@ -72,7 +72,7 @@ const portfolioData = {
   ],
   socials: [
     { icon: Twitter, href: 'https://x.com/Rafrqalmn?t=3asSeFLqEOxXGQCP1xEWoA&s=09' },
-    { icon: Instagram, href: '#' },
+    { icon: Instagram, href: 'https://www.instagram.com/rafrqalmn?igsh=dGpucjMxa2lsc2dt' },
     { icon: MessageCircle, href: '#' },
     { icon: Mail, href: '#' }
   ]
