@@ -15,7 +15,8 @@ import {
   Home as HomeIcon,
   Bookmark,
   Search,
-  Smile
+  Smile,
+  GraduationCap
 } from "lucide-react";
 import { useTheme } from "@/components/theme-provider";
 import { Button } from "@/components/ui/button";
@@ -51,6 +52,23 @@ const portfolioData = {
       desc: 'Game Developer merancang, mengembangkan, dan memprogram video game, mencakup aspek gameplay, grafis, suara, dan mekanika permainan untuk pengalaman interaktif.',
       cta: 'Games',
       ctaIcon: Terminal
+    }
+  ],
+  education: [
+    {
+      level: 'SMK',
+      school: 'SMKN 7 BATAM',
+      status: 'Saat ini'
+    },
+    {
+      level: 'SMP',
+      school: 'SMP 34 Batam',
+      status: 'Lulus'
+    },
+    {
+      level: 'SD',
+      school: 'SD 002 Nongsa',
+      status: 'Lulus'
     }
   ],
   portfolio: [
@@ -306,6 +324,46 @@ export default function Home() {
               </Card>
             </motion.div>
           ))}
+        </section>
+
+        {/* Education Section */}
+        <section className="mt-8 pb-8 animate-on-scroll">
+          <h2 className="text-2xl font-bold mb-6 text-center" data-testid="education-title">
+            Jenjang Pendidikan
+          </h2>
+          <div className="space-y-4">
+            {portfolioData.education.map((edu, idx) => (
+              <motion.div
+                key={idx}
+                initial={{ opacity: 0, x: -20 }}
+                animate={{ opacity: 1, x: 0 }}
+                transition={{ delay: idx * 0.1 }}
+                className="bg-card rounded-xl p-6 shadow-md hover:shadow-lg transition-shadow"
+                data-testid={`card-education-${idx}`}
+              >
+                <div className="flex items-center gap-4">
+                  <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
+                    <GraduationCap className="w-6 h-6 text-primary" />
+                  </div>
+                  <div className="flex-1">
+                    <h3 className="text-lg font-semibold text-card-foreground">
+                      {edu.level}
+                    </h3>
+                    <p className="text-muted-foreground">{edu.school}</p>
+                  </div>
+                  <div className="text-right">
+                    <span className={`px-3 py-1 rounded-full text-sm ${
+                      edu.status === 'Saat ini' 
+                        ? 'bg-green-100 text-green-700 dark:bg-green-900/20 dark:text-green-400' 
+                        : 'bg-blue-100 text-blue-700 dark:bg-blue-900/20 dark:text-blue-400'
+                    }`}>
+                      {edu.status}
+                    </span>
+                  </div>
+                </div>
+              </motion.div>
+            ))}
+          </div>
         </section>
 
         {/* Portfolio Section */}
