@@ -71,7 +71,7 @@ const portfolioData = {
     }
   ],
   socials: [
-    { icon: Twitter, href: '#' },
+    { icon: Twitter, href: 'https://x.com/Rafrqalmn?t=3asSeFLqEOxXGQCP1xEWoA&s=09' },
     { icon: Instagram, href: '#' },
     { icon: MessageCircle, href: '#' },
     { icon: Mail, href: '#' }
@@ -415,6 +415,8 @@ export default function Home() {
               <a
                 key={index}
                 href={social.href}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-14 h-14 rounded-full bg-primary text-primary-foreground flex items-center justify-center shadow-md hover:bg-primary/90 transition-colors"
                 data-testid={`link-social-${index}`}
               >
