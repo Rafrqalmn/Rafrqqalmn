@@ -123,6 +123,15 @@
     opacity: 1;
     transform: translateY(0);
   }
+
+  /* Ensure toast and manual test elements are always visible */
+  [data-radix-toast-viewport],
+  [data-radix-toast],
+  #toast-test {
+    opacity: 1 !important;
+    visibility: visible !important;
+    z-index: 9999 !important;
+  }
 }
 
 @keyframes fadeIn {
