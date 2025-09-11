@@ -204,6 +204,19 @@ export default function Home() {
         
         {/* Header */}
         <header className="mt-6 text-center animate-on-scroll">
+          <motion.div
+            initial={{ opacity: 0, scale: 0.8 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.5 }}
+            className="mb-6"
+          >
+            <img
+              src="/attached_assets/quality_restoration_20250204190901164_1757572438611.jpg"
+              alt="Rhafa Faruq Alamin"
+              className="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover mx-auto border-4 border-primary/20 shadow-lg"
+              data-testid="profile-image"
+            />
+          </motion.div>
           <motion.h1 
             initial={{ opacity: 0 }} 
             animate={{ opacity: 1 }}
