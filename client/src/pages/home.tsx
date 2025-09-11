@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from "react";
 import { motion } from "framer-motion";
+import profileImage from "@assets/quality_restoration_20250204190901164_1757572438611.jpg";
 import { 
   Globe, 
   Terminal, 
@@ -211,7 +212,7 @@ export default function Home() {
             className="mb-6"
           >
             <img
-              src="/attached_assets/quality_restoration_20250204190901164_1757572438611.jpg"
+              src={profileImage}
               alt="Rhafa Faruq Alamin"
               className="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover mx-auto border-4 border-primary/20 shadow-lg"
               data-testid="profile-image"
