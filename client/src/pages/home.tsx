@@ -11,7 +11,6 @@ import {
   Instagram, 
   Sun, 
   Moon, 
-  FileDown,
   Home as HomeIcon,
   Bookmark,
   Search,
@@ -182,40 +181,6 @@ export default function Home() {
     }, 1500);
   };
 
-  const handleDownloadCV = () => {
-    // Create a simple CV download simulation
-    const cvContent = `
-      CURRICULUM VITAE
-      
-      Nama: Rhafa Faruq Alamin
-      Sekolah: SMKN 7 BATAM
-      
-      Skills:
-      - HTML
-      - Python
-      - UI/UX Design
-      
-      Portfolio:
-      - Project Website Portfolio
-      - UI/UX App Design
-      - Mini Game
-    `;
-    
-    const blob = new Blob([cvContent], { type: 'text/plain' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = 'CV_Rhafa_Faruq_Alamin.txt';
-    document.body.appendChild(a);
-    a.click();
-    document.body.removeChild(a);
-    URL.revokeObjectURL(url);
-    
-    toast({
-      title: "Download Dimulai",
-      description: "CV sedang diunduh...",
-    });
-  };
 
   return (
     <div className="min-h-screen bg-background text-foreground transition-colors duration-300">
@@ -357,16 +322,6 @@ export default function Home() {
               <p className="leading-relaxed text-card-foreground" data-testid="about-text">
                 {portfolioData.about}
               </p>
-              <div className="mt-6 flex justify-center">
-                <Button
-                  onClick={handleDownloadCV}
-                  className="flex items-center gap-2"
-                  data-testid="button-download-cv"
-                >
-                  <FileDown className="w-5 h-5" />
-                  Download CV
-                </Button>
-              </div>
             </section>
 
             {/* Skills List */}
