@@ -1,0 +1,3 @@
+This is a placeholder for the actual CV PDF file that would be uploaded to the public directory. 
+In a real implementation, the actual PDF file would be placed here and the download functionality 
+would reference this file path.
